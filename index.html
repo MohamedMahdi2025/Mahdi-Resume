@@ -59,7 +59,7 @@ h1,h2,h3{font-family:var(--serif);color:var(--ink);margin:0;font-weight:500;lett
 .portrait{position:relative;margin:0}
 .portrait .frame{border-radius:22px 22px 0 0;overflow:hidden;background:#D9DCE3;aspect-ratio:1/1.08}
 .portrait img{width:100%;height:100%;object-fit:cover;object-position:50% 8%}
-.portrait figcaption{position:absolute;left:-26px;top:38px;background:var(--panel);border-radius:14px;padding:12px 16px;box-shadow:0 14px 34px -14px rgba(14,27,44,.4);font-size:14px;line-height:1.35;color:var(--muted)}
+.portrait figcaption{position:absolute;left:-26px;bottom:34px;background:var(--panel);border-radius:14px;padding:12px 16px;box-shadow:0 14px 34px -14px rgba(14,27,44,.4);font-size:14px;line-height:1.35;color:var(--muted)}
 .portrait figcaption b{display:block;color:var(--ink);font:600 16px/1.25 var(--sans)}
 .badge{position:absolute;right:-18px;bottom:44px;width:112px;height:112px;border-radius:50%;background:var(--sand);color:#fff;display:grid;place-content:center;text-align:center;box-shadow:0 14px 30px -14px rgba(14,27,44,.5);transform:rotate(-8deg)}
 .badge b{font:600 30px/1 var(--serif)}
@@ -192,10 +192,8 @@ footer{margin-top:72px;padding-top:24px;border-top:1px solid rgba(200,210,221,.1
   .area:nth-child(even){padding-left:24px;border-left:1px solid var(--rule)}
   .creds,.award{grid-template-columns:1fr}
   .sys{grid-template-columns:1fr 1fr}
-  .chart{grid-template-columns:1fr;row-gap:2px;padding:26px 22px 18px}
-  .chart .lbl{margin-top:12px}
-  .gridlines{left:22px;right:22px;top:26px;bottom:46px}
-  .axis{grid-column:1}
+  .chart{grid-template-columns:170px 1fr;row-gap:6px;padding:26px 22px 18px}
+  .gridlines{left:192px;right:22px;top:26px;bottom:46px}
   .seg .yrs{display:none}
 }
 @media (max-width:640px){
@@ -207,7 +205,18 @@ footer{margin-top:72px;padding-top:24px;border-top:1px solid rgba(200,210,221,.1
   section.block{padding:68px 0}
   .hero{padding-top:32px}
   .portrait{margin-left:14px;margin-right:14px}
-  .portrait figcaption{left:-14px;top:22px}
+  .portrait figcaption{left:-10px;bottom:22px;padding:10px 13px;font-size:13px}
+  .portrait figcaption b{font-size:14.5px}
+  .ctas{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+  .ctas .btn{justify-content:center}
+  .ctas .btn.solid{grid-column:1/-1}
+  .chart{grid-template-columns:104px 1fr;padding:22px 16px 16px;row-gap:4px}
+  .chart .lbl{font-size:12px;padding-right:8px}
+  .chart .lbl b{font-size:13px}
+  .track{height:34px}
+  .seg{top:6px;height:22px}
+  .gridlines{left:120px;right:16px;top:22px;bottom:42px}
+  .axis span{font-size:11.5px}
   .badge{width:92px;height:92px;right:-10px}
   .badge b{font-size:24px}
   .figs,.areas,.sys,.ways{grid-template-columns:1fr}
